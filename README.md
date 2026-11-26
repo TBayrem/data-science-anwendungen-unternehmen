@@ -1,5 +1,7 @@
 # Empfehlungen zur Nutzung von Data Science in Unternehmen
 
+**Webseite mit Prototyp zum Ausprobieren:** https://tbayrem.github.io/data-science-anwendungen-unternehmen/
+
 Projektarbeit im Modul *Software-Projektmanagement* (M.Sc. Wirtschaftsinformatik, Hochschule Worms, SoSe 2025, Betreuung: Prof. Dr. Thomas Barton), bearbeitet mit Scrum. Autor:innen laut Titelfolie: Bayrem Trabelsi, Sevde Dilci, Sarah Hauschildt.
 
 ## Inhalt
